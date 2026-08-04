@@ -12,4 +12,5 @@ public class PowerEventArgs : EventArgs
     public bool IsCharging { get; set; }
     public int BatteryPercentage { get; set; }
     public string? PowerSource { get; set; }
+    public string? EventType { get; set; } // "ChargerPluggedIn" or "ChargerUnplugged"
 }
