@@ -1,0 +1,29 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="EveSync.Gui.Views.MainWindow"
+        Title="EveSync"
+        Width="500" Height="350"
+        WindowStartupLocation="CenterScreen">
+    <Grid RowDefinitions="Auto,Auto,*">
+        <TextBlock Grid.Row="0" 
+                   Text="🚀 EveSync" 
+                   FontSize="24" 
+                   FontWeight="Bold"
+                   Margin="10" />
+        
+        <StackPanel Grid.Row="1" 
+                    Orientation="Horizontal" 
+                    Margin="10">
+            <TextBlock Text="🔌 Status: " />
+            <TextBlock x:Name="StatusText" 
+                       Text="Waiting for events..." />
+        </StackPanel>
+        
+        <ScrollViewer Grid.Row="2" 
+                      Margin="10">
+            <StackPanel x:Name="LogPanel">
+                <TextBlock Text="📡 Listening for system events..." />
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>
