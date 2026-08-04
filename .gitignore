@@ -41,7 +41,6 @@ bld/
 *.wixmspxml
 
 # Visual Studio Code
-.vscode/
 *.code-workspace
 
 # User-specific files
@@ -76,7 +75,6 @@ logs/
 *.txt
 
 # Environment
-.env
 *.env
 **/appsettings.Development.json
 **/appsettings.Production.json
@@ -110,3 +108,5 @@ TestResults/
 *.swp
 *.old
 *.bak
+config.bat
+node_modules
